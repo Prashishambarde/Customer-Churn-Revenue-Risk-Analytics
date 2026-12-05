@@ -1,4 +1,4 @@
-# SaaS Customer Churn Analysis (MySQL & Power BI)
+# Customer Churn & Revenue Risk Analysis (MySQL & Power BI) 
 
 ## About the Project
 In this project, I analyzed B2B SaaS customer data to understand why customers are churning, how much monthly recurring revenue (MRR) is being lost, and which active customers are most likely to leave next.
